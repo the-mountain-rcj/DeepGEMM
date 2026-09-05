@@ -1,0 +1,9 @@
+testcase_id,m,k,n
+split_k_small_m,1,4096,128
+tail_m,17,128,128
+decode_1,1,7168,2048
+decode_16,16,7168,2048
+prefill_128,128,7168,2048
+prefill_512,512,7168,2048
+prefill_2048,2048,7168,2048
+square_4096,4096,4096,4096
